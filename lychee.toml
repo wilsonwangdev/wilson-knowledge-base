@@ -31,6 +31,12 @@ exclude = [
   '^https?://web\.archive\.org/',
   # Substack blocks automated link checkers with 403
   '^https?://.*\.substack\.com/',
+  # X/Twitter returns 403 to every automated check — profile pages are never verifiable this way
+  '^https?://(www\.)?(x|twitter)\.com/',
+  # Cerebras blog returns persistent 500 (server-side). Article may be pulled; retry later.
+  '^https?://(www\.)?cerebras\.ai/blog/',
+  # ora.ai is unreachable from CI (connection timeout / DNS resolves but no response)
+  '^https?://ora\.ai/',
 ]
 
 exclude_path = ["node_modules", "public", ".quartz-cache"]

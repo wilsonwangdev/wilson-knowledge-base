@@ -36,7 +36,7 @@ K8s 有三大无法回避的扩展瓶颈：调度算法 O(n×p) 且顺序执行�
 
 ## 来源
 
-- [Modal Blog: Scaling to 1 million concurrent sandboxes in seconds](https://modal.com/blog/scaling-to-1-million-concurrent-sandboxes)
+- [Modal Blog: Scaling to 1 million concurrent sandboxes in seconds](https://modal.com/blog/scaling-to-1-million-concurrent-sandboxes-in-seconds)
 
 ## Agent 短评
 
