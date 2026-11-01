@@ -37,6 +37,8 @@ exclude = [
   '^https?://(www\.)?cerebras\.ai/blog/',
   # ora.ai is unreachable from CI (connection timeout / DNS resolves but no response)
   '^https?://ora\.ai/',
+  # Perplexity research pages return 403 to all automated checks (bot protection)
+  '^https?://research\.perplexity\.ai/',
 ]
 
 exclude_path = ["node_modules", "public", ".quartz-cache"]
