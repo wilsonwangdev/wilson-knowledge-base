@@ -1,6 +1,6 @@
 ---
 title: "Principles of Loop Engineering：九条原则，把 agent 循环的停机条件写成数字"
-date: 2026-12-11T10:00
+date: 2026-12-15T10:00
 tags: [agent-loops, coding-agents, automation, backpressure, code-review, ai-assisted-development]
 aliases:
   - 阅读列表/2026年12月/principles-of-loop-engineering
